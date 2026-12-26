@@ -1,0 +1,30 @@
+{
+  "id": "superai-49",
+  "slug": "deepwiki-repodoc",
+  "name_en": "SuperAI RepoWiki Studio",
+  "name_zh": "SuperAI 代码解构师",
+  "version": "1.0.0",
+  "category": "git-code-review",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "git",
+    "code-review",
+    "wiki",
+    "architecture",
+    "onboarding",
+    "代码文档",
+    "仓库分析",
+    "架构图谱"
+  ],
+  "summary_en": "Automated repository architecture wiki generator producing module call graphs and developer onboarding guides.",
+  "summary_zh": "代码仓库一键生成全景架构文档、模块调用关系图与团队上手指南的代码解构工具。",
+  "homepage": "https://superai.fan/plugins/deepwiki-repodoc",
+  "repository": "https://github.com/superai-fan/superai-49-deepwiki-repodoc",
+  "zero_trust_verified": true
+}
